@@ -1,0 +1,396 @@
+[
+  {
+    "file_name": "attestation hébergement - 1.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "attestation hébergement - 2.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "attestation hébergement - 3.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "attestation hébergement - 4.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "attestation hébergement - 5.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "attestation hébergement.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "attestation_hebergement"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière 1.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière 2.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière 3.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière 4.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière 5.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "avis taxe foncière.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "taxe_fonciere"
+      },
+      {
+        "page": 2,
+        "type": "taxe_fonciere"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-1.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-10.pdf",
+    "nb_pages": 4,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      },
+      {
+        "page": 4,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-11.pdf",
+    "nb_pages": 4,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      },
+      {
+        "page": 4,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-12.pdf",
+    "nb_pages": 3,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-13.pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-14.pdf",
+    "nb_pages": 3,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-15.pdf",
+    "nb_pages": 3,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-16.pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-17.pdf",
+    "nb_pages": 4,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      },
+      {
+        "page": 4,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "impot-18.pdf",
+    "nb_pages": 4,
+    "pages": [
+      {
+        "page": 1,
+        "type": "avis_impot"
+      },
+      {
+        "page": 2,
+        "type": "avis_impot"
+      },
+      {
+        "page": 3,
+        "type": "avis_impot"
+      },
+      {
+        "page": 4,
+        "type": "avis_impot"
+      }
+    ]
+  },
+  {
+    "file_name": "output (14).pdf",
+    "nb_pages": 1,
+    "pages": [
+      {
+        "page": 1,
+        "type": "bulletin_paie"
+      }
+    ]
+  },
+  {
+    "file_name": "output (15).pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "bulletin_paie"
+      },
+      {
+        "page": 2,
+        "type": "bulletin_paie"
+      }
+    ]
+  },
+  {
+    "file_name": "output (16).pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "bulletin_paie"
+      },
+      {
+        "page": 2,
+        "type": "bulletin_paie"
+      }
+    ]
+  },
+  {
+    "file_name": "output (17).pdf",
+    "nb_pages": 3,
+    "pages": [
+      {
+        "page": 1,
+        "type": "releve_compte"
+      },
+      {
+        "page": 2,
+        "type": "releve_compte"
+      },
+      {
+        "page": 3,
+        "type": "releve_compte"
+      }
+    ]
+  },
+  {
+    "file_name": "output (18).pdf",
+    "nb_pages": 2,
+    "pages": [
+      {
+        "page": 1,
+        "type": "releve_compte"
+      },
+      {
+        "page": 2,
+        "type": "releve_compte"
+      }
+    ]
+  }
+]
